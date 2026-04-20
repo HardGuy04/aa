@@ -1,0 +1,321 @@
+/* =============================================
+   USERS.CSS - Quản lý Người dùng (Admin Page)
+   ============================================= */
+
+   .users-page {
+    padding: 24px;
+    max-width: 1400px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+  }
+  
+  /* ==================== HEADER ==================== */
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  
+  .page-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0;
+  }
+  
+  .header-actions {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .add-btn {
+    background-color: #27ae60;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px #27ae60;
+  }
+  
+  .add-btn:hover {
+    background-color: #27ae60;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px #27ae60;
+  }
+  
+  .reset-btn {
+    background-color: #6b7280;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .reset-btn:hover {
+    background-color: #4b5563;
+  }
+  
+  /* ==================== TABLE ==================== */
+  .table-wrapper {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+                0 4px 6px -4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+  }
+  
+  .users-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    color: #374151;
+  }
+  
+  .users-table thead {
+    background: #f8fafc;
+  }
+  
+  .users-table th {
+    padding: 18px 20px;
+    text-align: left;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    font-size: 12.5px;
+    letter-spacing: 0.5px;
+  }
+  
+  .users-table th.text-center {
+    text-align: center;
+  }
+  
+  .users-table td {
+    padding: 18px 20px;
+    border-top: 1px solid #f1f5f9;
+  }
+  
+  .users-table tbody tr {
+    transition: background-color 0.2s ease;
+  }
+  
+  .users-table tbody tr:hover {
+    background-color: #f8fafc;
+  }
+  
+  .users-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+  
+  /* Password cell */
+  .password-cell {
+    font-family: ui-monospace, monospace;
+    font-size: 13px;
+    background: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 6px;
+    color: #64748b;
+    display: inline-block;
+  }
+  
+  /* Status badge */
+  .status-badge {
+    padding: 6px 16px;
+    border-radius: 9999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    display: inline-block;
+    text-align: center;
+    min-width: 92px;
+  }
+  
+  .status-active {
+    background: #dcfce7;
+    color: #166534;
+  }
+  
+  .status-locked {
+    background: #fee2e2;
+    color: #b91c1c;
+  }
+  
+  /* Action button */
+  .action-btn {
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+  
+  .action-btn.lock {
+    color: #dc2626;
+  }
+  
+  .action-btn.lock:hover {
+    color: #b91c1c;
+    text-decoration: underline;
+  }
+  
+  .action-btn.unlock {
+    color: #10b981;
+  }
+  
+  .action-btn.unlock:hover {
+    color: #059669;
+    text-decoration: underline;
+  }
+  
+  /* Empty state */
+  .empty-state {
+    padding: 80px 20px;
+    text-align: center;
+    color: #64748b;
+    font-size: 15px;
+  }
+  
+  /* ==================== PAGINATION ==================== */
+  .pagination {
+    margin-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .pagination-info {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  
+  .pagination-controls button {
+    min-width: 38px;
+    height: 38px;
+    border: 1px solid #e2e8f0;
+    background: white;
+    border-radius: 8px;
+    font-weight: 500;
+    color: #475569;
+    transition: all 0.2s ease;
+  }
+  
+  .pagination-controls button:hover:not(:disabled) {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+  }
+  
+  .pagination-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  
+  .pagination-controls button.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3);
+  }
+  
+  .pagination-size {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #64748b;
+    font-size: 14px;
+  }
+  
+  .pagination-size select {
+    padding: 8px 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: border-color 0.2s;
+  }
+  
+  .pagination-size select:focus {
+    border-color: #3b82f6;
+    outline: none;
+  }
+  
+  /* ==================== RESPONSIVE ==================== */
+  @media (max-width: 768px) {
+    .users-page {
+      padding: 16px;
+    }
+  
+    .page-header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .pagination {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 16px;
+    }
+  
+    .pagination-controls {
+      justify-content: center;
+    }
+  
+    .users-table th,
+    .users-table td {
+      padding: 14px 12px;
+      font-size: 13.5px;
+    }
+  }
+  .butonadd {
+    background-color: #27ae60;          
+    color: white;
+    padding: 12px 24px;
+    margin-left:20px;
+    border-radius: 12px;             
+    font-weight: 600;                   
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;          /* Hiệu ứng mượt */
+    box-shadow: 0 4px 10px rgba(39, 174, 96, 0.4);  /* Shadow nhẹ ban đầu */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;                           /* Nếu thêm icon thì khoảng cách đẹp */
+  }
+  
+  .butonadd:hover {
+    background-color: #219653;          /* Tối hơn khi hover (xanh đậm hơn) */
+    transform: translateY(-2px);        /* Nâng lên nhẹ */
+    box-shadow: 0 6px 15px rgba(39, 174, 96, 0.6);  /* Shadow to hơn */
+    box-shadow: 0 6px 15px rgba(39, 174, 96, 0.5);
+  }
+  
+  .butonadd:active {
+    transform: translateY(0);           /* Nhấn xuống khi click */
+    box-shadow: 0 2px 6px rgba(39, 174, 96, 0.4);
+  }
+  
+  .butonadd:focus {
+    outline: none;
+    ring: 2px solid #27ae60;            /* Viền focus khi dùng tab */
+    ring-offset: 2px;
+  }

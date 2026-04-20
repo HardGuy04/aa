@@ -1,0 +1,349 @@
+/* ===== PAGE CONTAINER ===== */
+
+body{
+    background:#f5f7fb;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+  }
+  
+  
+  /* ===== PAGE TITLE ===== */
+  
+  h1{
+    color:#1f2937;
+    letter-spacing:0.5px;
+    font-size:30px;
+  }
+  
+  
+  /* ===== FILTER BUTTONS ===== */
+  
+  button{
+    cursor:pointer;
+    transition:all 0.25s ease;
+  }
+  
+  button:hover{
+    transform:translateY(-1px);
+    box-shadow:0 6px 14px rgba(0,0,0,0.08);
+  }
+  
+  
+  /* active filter */
+  
+  .bg-blue-600{
+    background:linear-gradient(90deg,#2563eb,#4f46e5) !important;
+    color:white;
+  }
+  
+  
+  /* ===== TABLE CARD ===== */
+  
+  .bg-white{
+    border-radius:18px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.06);
+    border:1px solid #eef1f6;
+    overflow:hidden;
+  }
+  
+  
+  /* ===== TABLE ===== */
+  
+  table{
+    width:100%;
+    border-collapse:collapse;
+  }
+  
+  
+  /* ===== HEADER ===== */
+  
+  thead{
+    background:#f1f5f9;
+  }
+  
+  thead th{
+    font-size:13px;
+    font-weight:700;
+    color:#64748b;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+  }
+  
+  
+  /* ===== CELL ===== */
+  
+  th, td{
+    padding:18px 20px;
+    text-align:left;
+  }
+  
+  
+  /* ===== TABLE ROW ===== */
+  
+  tbody tr{
+    border-top:1px solid #eef2f6;
+    transition:all 0.2s ease;
+  }
+  
+  
+  /* zebra rows */
+  
+  tbody tr:nth-child(even){
+    background:#fafbfc;
+  }
+  
+  
+  /* hover highlight */
+  
+  tbody tr:hover{
+    background:#f1f5f9;
+  }
+  
+  
+  /* ===== ORDER ID ===== */
+  
+  .font-mono{
+    font-weight:700;
+    color:#1e293b;
+  }
+  
+  
+  /* ===== PRICE ===== */
+  
+  .font-medium{
+    color:#0f172a;
+    font-weight:700;
+  }
+  
+  
+  /* ===== STATUS BADGE ===== */
+  
+  .status-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:6px 12px;
+    border-radius:999px;
+    font-size:12px;
+    font-weight:600;
+  }
+  
+  
+  /* pending */
+  
+  .bg-yellow-100{
+    background:#fef9c3 !important;
+  }
+  
+  .text-yellow-700{
+    color:#92400e !important;
+    font-weight:600;
+  }
+  
+  
+  /* confirmed */
+  
+  .bg-green-100{
+    background:#dcfce7 !important;
+  }
+  
+  .text-green-700{
+    color:#166534 !important;
+    font-weight:600;
+  }
+  
+  
+  /* cancelled */
+  
+  .bg-red-100{
+    background:#fee2e2 !important;
+  }
+  
+  .text-red-700{
+    color:#991b1b !important;
+    font-weight:600;
+  }
+  
+  
+  /* ===== ACTION BUTTONS ===== */
+  
+  .bg-green-600{
+    background:linear-gradient(90deg,#22c55e,#16a34a) !important;
+  }
+  
+  .bg-green-600:hover{
+    background:linear-gradient(90deg,#16a34a,#15803d) !important;
+    transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(34,197,94,0.4);
+  }
+  
+  
+  .bg-red-600{
+    background:linear-gradient(90deg,#ef4444,#dc2626) !important;
+  }
+  
+  .bg-red-600:hover{
+    background:linear-gradient(90deg,#dc2626,#b91c1c) !important;
+    transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(239,68,68,0.4);
+  }
+  
+  
+  /* ===== BUTTON TEXT ===== */
+  
+  .text-white{
+    font-weight:600;
+    letter-spacing:0.3px;
+  }
+  
+  
+  /* ===== ROUNDED BUTTON ===== */
+  
+  .rounded-xl{
+    border-radius:10px;
+  }
+  
+  .rounded-full{
+    border-radius:999px;
+  }
+  
+  
+  /* ===== TABLE CELL ===== */
+  
+  td{
+    font-size:14px;
+    color:#374151;
+  }
+  
+  th{
+    padding:16px;
+  }
+  
+  td{
+    padding:16px;
+  }
+  
+  
+  /* ===== ICON ALIGN ===== */
+  
+  th svg{
+    margin-right:6px;
+    vertical-align:middle;
+  }
+  
+  .status-badge svg{
+    width:14px;
+    height:14px;
+  }
+  
+  
+  /* ===== RESPONSIVE ===== */
+  
+  @media (max-width:900px){
+  
+    table{
+      font-size:13px;
+    }
+  
+    th,td{
+      padding:12px;
+    }
+  
+  }
+  
+  @media (max-width:700px){
+  
+    .flex{
+      flex-wrap:wrap;
+    }
+  
+    button{
+      font-size:13px;
+      padding:6px 14px;
+    }
+  
+  }
+  /* ===== PAGINATION ===== */
+
+.pagination-wrapper{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:24px;
+}
+
+
+/* ===== PAGINATION INFO ===== */
+
+.pagination-info{
+  font-size:14px;
+  color:#64748b;
+}
+
+.pagination-info strong{
+  color:#1e293b;
+}
+
+
+/* ===== PAGINATION ===== */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pagination-info {
+  color: #555;
+  font-size: 14px;
+}
+
+.pagination-controls {
+  display: flex;
+  gap: 6px;
+}
+
+.pagination-controls button {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+.pagination-controls button.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.pagination-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-size {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.pagination-size select {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.px-4 py-1 rounded-full text-xs bg-blue-100 text-blue-700{
+  color: rgb(16, 212, 242);
+}
